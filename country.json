@@ -1,0 +1,566 @@
+{
+  "name": "Mali",
+  "slug": "mali",
+  "iso2": "ML",
+  "accent": "#14B53A",
+  "capital": "Bamako",
+  "officialName": "Republic of Mali",
+  "tagline": "Bamako transitional desks under Assimi Goïta, not an elected cabinet",
+  "population": "≈23 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "French",
+    "Bambara"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "The military transition is stated, not dressed up as a normal presidency",
+    "Health and national education kept on the ministries that still run them",
+    "Region and cercle routing for Bamako, Sikasso, and Mopti"
+  ],
+  "priorityServices": [
+    "health-social-development",
+    "national-education",
+    "economy-finance",
+    "territorial-administration",
+    "security",
+    "agriculture"
+  ],
+  "nationalFocus": "Naming the transitional presidency honestly, and still showing which Bamako ministry issues the health, school, or civil-status paper.",
+  "geo": {
+    "levels": [
+      "Region",
+      "Cercle",
+      "Commune"
+    ],
+    "regions": [
+      {
+        "name": "Bamako",
+        "districts": [
+          {
+            "name": "Commune I",
+            "areas": [
+              "Banconi",
+              "Boulkassoumbougou",
+              "Djelibougou"
+            ]
+          },
+          {
+            "name": "Commune V",
+            "areas": [
+              "Badalabougou",
+              "Sabalibougou",
+              "Quartier Mali"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sikasso",
+        "districts": [
+          {
+            "name": "Sikasso",
+            "areas": [
+              "Sikasso Centre",
+              "Wayerma",
+              "Mancourani"
+            ]
+          },
+          {
+            "name": "Koutiala",
+            "areas": [
+              "Koutiala",
+              "Molobala",
+              "Zangasso"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ségou",
+        "districts": [
+          {
+            "name": "Ségou",
+            "areas": [
+              "Ségou Centre",
+              "Pelengana",
+              "Sebougou"
+            ]
+          },
+          {
+            "name": "San",
+            "areas": [
+              "San",
+              "Teneni",
+              "Sy"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mopti",
+        "districts": [
+          {
+            "name": "Mopti",
+            "areas": [
+              "Mopti",
+              "Sevare",
+              "Fatoma"
+            ]
+          },
+          {
+            "name": "Djenné",
+            "areas": [
+              "Djenné",
+              "Femaye",
+              "Kewa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gao",
+        "districts": [
+          {
+            "name": "Gao",
+            "areas": [
+              "Gao Centre",
+              "Aljanabandia",
+              "Chateau"
+            ]
+          },
+          {
+            "name": "Ansongo",
+            "areas": [
+              "Ansongo",
+              "Bara",
+              "Tessit"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kayes",
+        "districts": [
+          {
+            "name": "Kayes",
+            "areas": [
+              "Kayes Centre",
+              "Liberté",
+              "Khasso"
+            ]
+          },
+          {
+            "name": "Kita",
+            "areas": [
+              "Kita",
+              "Kokofata",
+              "Sebekoro"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Transitional military-led republic. The president of the transition holds executive power after successive coups. Elections that would restore a civilian presidency have not produced the government listed here.",
+  "executive": "Assimi Goïta is president of the transition and is listed as head of state and head of government. Verified 2 December 2026. Mali is also in the Alliance of Sahel States. Ministries in Bamako still administer services under that transitional authority.",
+  "repoDescription": "Mali citizen desk for the transitional presidency of Assimi Goïta, the Ministry of Health and Social Development, and the ministries that still issue papers.",
+  "sources": [
+    "https://www.presidence.ml/",
+    "https://en.wikipedia.org/wiki/Government_of_Mali"
+  ],
+  "ministries": [
+    {
+      "slug": "health-social-development",
+      "name": "Ministry of Health and Social Development",
+      "icon": "Stethoscope",
+      "description": "Health and Social Development runs hospitals and community health centers under the transitional authorities.",
+      "services": [
+        {
+          "name": "Community health center file",
+          "description": "A patient opens a file at a centre de santé communautaire Residents of Mali file this with Ministry of Health and Social Development."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "A community center refers a patient to the regional hospital Residents of Mali file this with Ministry of Health and Social Development."
+        },
+        {
+          "name": "Vaccination card",
+          "description": "A center updates a child's vaccination card Residents of Mali file this with Ministry of Health and Social Development."
+        }
+      ],
+      "commonIssues": [
+        "In Mali, which counter accepts Community health center file when the applicant lives outside the main city",
+        "A Hospital referral file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Vaccination card after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Community health center file packet, matching the civil identity record.",
+        "Scan Hospital referral supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Community health center file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A patient opens a file at a centre de santé communautaire Residents of Mali file this with Ministry of Health and Social Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Community health center file form must match the identity document Mali already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Community health center file at Ministry of Health and Social Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "national-education",
+      "name": "Ministry of National Education",
+      "icon": "GraduationCap",
+      "description": "National Education runs public schools and examinations under the transition Residents of Mali use Ministry of National Education for this work.",
+      "services": [
+        {
+          "name": "Public school place",
+          "description": "Parents seek a place in a public school Residents of Mali file this with Ministry of National Education."
+        },
+        {
+          "name": "DEF or baccalaureate result",
+          "description": "A candidate requests an examination result Residents of Mali file this with Ministry of National Education."
+        },
+        {
+          "name": "School transfer",
+          "description": "A pupil moving cercles asks for a transfer paper Residents of Mali file this with Ministry of National Education."
+        }
+      ],
+      "commonIssues": [
+        "In Mali, which counter accepts Public school place when the applicant lives outside the main city",
+        "A DEF or baccalaureate result file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on School transfer after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Public school place packet, matching the civil identity record.",
+        "Scan DEF or baccalaureate result supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Public school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public school Residents of Mali file this with Ministry of National Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Public school place form must match the identity document Mali already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Public school place at Ministry of National Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "economy-finance",
+      "name": "Ministry of Economy and Finance",
+      "icon": "Banknote",
+      "description": "Economy and Finance collects taxes and customs duties through the offices still operating in Bamako and the regions.",
+      "services": [
+        {
+          "name": "NIF tax number",
+          "description": "A business obtains a numéro d'identification fiscale Residents of Mali file this with Ministry of Economy and Finance."
+        },
+        {
+          "name": "Tax declaration",
+          "description": "A taxpayer files the declaration the revenue office requires Residents of Mali file this with Ministry of Economy and Finance."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "An importer files a customs declaration Residents of Mali file this with Ministry of Economy and Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Mali, which counter accepts NIF tax number when the applicant lives outside the main city",
+        "A Tax declaration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Customs declaration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the NIF tax number packet, matching the civil identity record.",
+        "Scan Tax declaration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "NIF tax number",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A business obtains a numéro d'identification fiscale Residents of Mali file this with Ministry of Economy and Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the NIF tax number form must match the identity document Mali already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge NIF tax number at Ministry of Economy and Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "territorial-administration",
+      "name": "Ministry of Territorial Administration",
+      "icon": "Landmark",
+      "description": "Territorial Administration keeps civil status and supervises regions, cercles, and communes.",
+      "services": [
+        {
+          "name": "Civil status certificate",
+          "description": "A person requests a birth or marriage certificate Residents of Mali file this with Ministry of Territorial Administration."
+        },
+        {
+          "name": "National identity card",
+          "description": "Citizens apply for the national identity card Residents of Mali file this with Ministry of Territorial Administration."
+        },
+        {
+          "name": "Residence certificate",
+          "description": "A commune confirms residence Residents of Mali file this with Ministry of Territorial Administration."
+        }
+      ],
+      "commonIssues": [
+        "In Mali, which counter accepts Civil status certificate when the applicant lives outside the main city",
+        "A National identity card file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Residence certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Civil status certificate packet, matching the civil identity record.",
+        "Scan National identity card supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Civil status certificate",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person requests a birth or marriage certificate Residents of Mali file this with Ministry of Territorial Administration."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Civil status certificate form must match the identity document Mali already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Civil status certificate at Ministry of Territorial Administration and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "security",
+      "name": "Ministry of Security",
+      "icon": "Shield",
+      "description": "The security ministry handles police administration and internal security papers.",
+      "services": [
+        {
+          "name": "Police record",
+          "description": "An applicant requests a police record Residents of Mali file this with Ministry of Security."
+        },
+        {
+          "name": "Lost document declaration",
+          "description": "A resident declares a lost identity paper Residents of Mali file this with Ministry of Security."
+        },
+        {
+          "name": "Checkpoint complaint",
+          "description": "A traveler asks which office takes a checkpoint complaint Residents of Mali file this with Ministry of Security."
+        }
+      ],
+      "commonIssues": [
+        "In Mali, which counter accepts Police record when the applicant lives outside the main city",
+        "A Lost document declaration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Checkpoint complaint after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Police record packet, matching the civil identity record.",
+        "Scan Lost document declaration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Police record",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An applicant requests a police record Residents of Mali file this with Ministry of Security."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Police record form must match the identity document Mali already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Police record at Ministry of Security and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture",
+      "icon": "Wheat",
+      "description": "The Ministry of Agriculture registers farmers and seasonal support under the transition.",
+      "services": [
+        {
+          "name": "Farmer card",
+          "description": "A farmer updates the farmer card Residents of Mali file this with Ministry of Agriculture."
+        },
+        {
+          "name": "Input distribution list",
+          "description": "A grower checks the seasonal input list Residents of Mali file this with Ministry of Agriculture."
+        },
+        {
+          "name": "Livestock movement paper",
+          "description": "A herder asks which movement paper is required Residents of Mali file this with Ministry of Agriculture."
+        }
+      ],
+      "commonIssues": [
+        "In Mali, which counter accepts Farmer card when the applicant lives outside the main city",
+        "A Input distribution list file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Livestock movement paper after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Farmer card packet, matching the civil identity record.",
+        "Scan Input distribution list supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Farmer card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farmer updates the farmer card Residents of Mali file this with Ministry of Agriculture."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Farmer card form must match the identity document Mali already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Farmer card at Ministry of Agriculture and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mines",
+      "name": "Ministry of Mines",
+      "icon": "Mountain",
+      "description": "The mines ministry licenses artisanal and industrial mining Residents of Mali use Ministry of Mines for this work.",
+      "services": [
+        {
+          "name": "Artisanal mining permit",
+          "description": "A small operator asks about an artisanal mining permit Residents of Mali file this with Ministry of Mines."
+        },
+        {
+          "name": "Community complaint about a site",
+          "description": "A commune asks which desk records a mining-site complaint Residents of Mali file this with Ministry of Mines."
+        },
+        {
+          "name": "Export authorization query",
+          "description": "A trader asks which authorization a gold export needs Residents of Mali file this with Ministry of Mines."
+        }
+      ],
+      "commonIssues": [
+        "In Mali, which counter accepts Artisanal mining permit when the applicant lives outside the main city",
+        "A Community complaint about a site file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Export authorization query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Artisanal mining permit packet, matching the civil identity record.",
+        "Scan Community complaint about a site supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Artisanal mining permit",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A small operator asks about an artisanal mining permit Residents of Mali file this with Ministry of Mines."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Artisanal mining permit form must match the identity document Mali already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Artisanal mining permit at Ministry of Mines and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy",
+      "name": "Ministry of Energy",
+      "icon": "Zap",
+      "description": "The energy ministry sets policy for EDM, the power utility Residents of Mali use Ministry of Energy for this work.",
+      "services": [
+        {
+          "name": "EDM connection",
+          "description": "A household applies for an EDM power connection Residents of Mali file this with Ministry of Energy."
+        },
+        {
+          "name": "Bill dispute",
+          "description": "A subscriber disputes an EDM bill Residents of Mali file this with Ministry of Energy."
+        },
+        {
+          "name": "Outage report",
+          "description": "A neighborhood reports an outage Residents of Mali file this with Ministry of Energy."
+        }
+      ],
+      "commonIssues": [
+        "In Mali, which counter accepts EDM connection when the applicant lives outside the main city",
+        "A Bill dispute file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Outage report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the EDM connection packet, matching the civil identity record.",
+        "Scan Bill dispute supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "EDM connection",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household applies for an EDM power connection Residents of Mali file this with Ministry of Energy."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the EDM connection form must match the identity document Mali already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge EDM connection at Ministry of Energy and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
